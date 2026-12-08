@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/barzoj/somtoday-mcp/compare/v0.5.0...v0.5.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** resolve npm audit advisories (cross-spawn, minimatch) ([#107](https://github.com/barzoj/somtoday-mcp/issues/107)) ([905310b](https://github.com/barzoj/somtoday-mcp/commit/905310bf0395ebb22a7e605c52722f0d45d8a1fa)), closes [#106](https://github.com/barzoj/somtoday-mcp/issues/106)
+
 ## [0.5.0](https://github.com/barzoj/somtoday-mcp/compare/v0.4.0...v0.5.0) (2026-11-26)
 
 
