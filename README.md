@@ -8,6 +8,8 @@
 [![ToolSDK MCP Registry](https://badges.toolsdk.ai/badge/somtoday-mcp)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/#somtoday-mcp)
 [![barzoj/somtoday-mcp MCP server](https://glama.ai/mcp/servers/barzoj/somtoday-mcp/badges/score.svg)](https://glama.ai/mcp/servers/barzoj/somtoday-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-barzoj-somtoday-mcp-db040c88/badge.svg)](https://www.tensorblock.co/mcp/servers/github-barzoj-somtoday-mcp-db040c88)
+
 Read-only [MCP](https://modelcontextprotocol.io/) server for the Somtoday parent portal. It lets an AI assistant such as Cursor or Claude Desktop look up your child's timetable, homework, and grades from your own parent account.
 
 It runs locally on your computer over stdio. Nothing is sent anywhere except to Somtoday itself.
