@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/barzoj/somtoday-mcp/compare/v0.5.1...v0.5.2) (2026-12-21)
+
+
+### Documentation
+
+* add TensorBlock MCP Index badge ([#112](https://github.com/barzoj/somtoday-mcp/issues/112)) ([8b7661b](https://github.com/barzoj/somtoday-mcp/commit/8b7661bf0eb897c74d6bc74c6b96628255116c4d))
+
 ## [0.5.1](https://github.com/barzoj/somtoday-mcp/compare/v0.5.0...v0.5.1) (2026-12-08)
 
 
